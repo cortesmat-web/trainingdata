@@ -1,31 +1,10 @@
 {
-  "generated_at": "2026-12-01T10:55:43.985918",
+  "generated_at": "2026-12-02T08:24:21.345120",
   "version": "3.112",
   "script_hash": "5b85d9c9b9b5",
   "scan_hours": 168,
   "retention_days": 60,
   "activities": [
-    {
-      "activity_id": "i192779347",
-      "date": "2026-10-02",
-      "type": "Ride",
-      "name": "San Isidro Road Cycling",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 6701,
-          "avg_power": 168,
-          "max_power": 1328,
-          "avg_hr": 123,
-          "max_hr": 162,
-          "avg_cadence": 72.942856,
-          "zone": 2,
-          "training_load": 82.24298,
-          "decoupling": -3.503326
-        }
-      ]
-    },
     {
       "activity_id": "i193476965",
       "date": "2026-10-04",
@@ -2092,6 +2071,105 @@
           "avg_cadence": 75.0,
           "zone": 1,
           "training_load": 0.00458897
+        }
+      ]
+    },
+    {
+      "activity_id": "i216902154",
+      "date": "2026-12-01",
+      "type": "Run",
+      "name": "San Isidro Running",
+      "interval_summary": [
+        "2x 4m18s 141bpm",
+        "1x 69s 150bpm"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 181,
+          "avg_power": 337,
+          "max_power": 396,
+          "avg_hr": 119,
+          "max_hr": 133,
+          "avg_cadence": 74.878456,
+          "zone": 1,
+          "training_load": 3.068165,
+          "decoupling": 12.419067
+        },
+        {
+          "type": "WORK",
+          "label": "258s@378w78rpm",
+          "duration_secs": 249,
+          "avg_power": 367,
+          "max_power": 411,
+          "avg_hr": 135,
+          "max_hr": 155,
+          "avg_cadence": 77.38152,
+          "zone": 2,
+          "training_load": 5.2386317,
+          "decoupling": 8.191821
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 307,
+          "avg_power": 372,
+          "max_power": 459,
+          "avg_hr": 143,
+          "max_hr": 148,
+          "avg_cadence": 77.85017,
+          "zone": 2,
+          "training_load": 6.599664,
+          "decoupling": -12.613813
+        },
+        {
+          "type": "WORK",
+          "label": "258s@378w78rpm",
+          "duration_secs": 267,
+          "avg_power": 389,
+          "max_power": 423,
+          "avg_hr": 146,
+          "max_hr": 150,
+          "avg_cadence": 77.89139,
+          "zone": 3,
+          "training_load": 6.307112,
+          "decoupling": -2.349195
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 367,
+          "avg_power": 341,
+          "max_power": 466,
+          "avg_hr": 149,
+          "max_hr": 155,
+          "avg_cadence": 78.00817,
+          "zone": 3,
+          "training_load": 6.6714478,
+          "decoupling": -4.3393455
+        },
+        {
+          "type": "WORK",
+          "label": "69s@494w78rpm",
+          "duration_secs": 69,
+          "avg_power": 494,
+          "max_power": 538,
+          "avg_hr": 150,
+          "max_hr": 153,
+          "avg_cadence": 78.347824,
+          "zone": 3,
+          "training_load": 2.4563901,
+          "decoupling": 1.4423622
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 186,
+          "avg_power": 359,
+          "max_power": 453,
+          "avg_hr": 150,
+          "max_hr": 154,
+          "avg_cadence": 78.20968,
+          "zone": 3,
+          "training_load": 4.128166,
+          "decoupling": 14.563963
         }
       ]
     }
