@@ -1,108 +1,10 @@
 {
-  "generated_at": "2026-12-03T10:27:58.483680",
+  "generated_at": "2026-12-04T07:12:08.661835",
   "version": "3.112",
   "script_hash": "5b85d9c9b9b5",
   "scan_hours": 168,
   "retention_days": 60,
   "activities": [
-    {
-      "activity_id": "i193476965",
-      "date": "2026-10-04",
-      "type": "Ride",
-      "name": "San Isidro Road Cycling",
-      "interval_summary": [
-        "2x 14m22s 140w",
-        "1x 40m42s 267w",
-        "1x 3h16m 172w"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "862s@140w69rpm",
-          "duration_secs": 897,
-          "avg_power": 135,
-          "max_power": 515,
-          "avg_hr": 119,
-          "max_hr": 136,
-          "avg_cadence": 64.95912,
-          "zone": 1,
-          "training_load": 2.8561
-        },
-        {
-          "type": "WORK",
-          "label": "2442s@267w89rpm",
-          "duration_secs": 2442,
-          "avg_power": 267,
-          "max_power": 706,
-          "avg_hr": 152,
-          "max_hr": 163,
-          "avg_cadence": 88.97254,
-          "zone": 3,
-          "training_load": 59.5132,
-          "decoupling": 4.8997674
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1,
-          "avg_hr": 146,
-          "max_hr": 146,
-          "zone": 1,
-          "training_load": 0.006579012
-        },
-        {
-          "type": "WORK",
-          "label": "862s@140w69rpm",
-          "duration_secs": 827,
-          "avg_power": 144,
-          "max_power": 692,
-          "avg_hr": 123,
-          "max_hr": 147,
-          "avg_cadence": 72.90491,
-          "zone": 1,
-          "training_load": 5.6448393,
-          "decoupling": -15.515008
-        },
-        {
-          "type": "WORK",
-          "label": "11790s@172w73rpm",
-          "duration_secs": 11790,
-          "avg_power": 172,
-          "max_power": 1153,
-          "avg_hr": 132,
-          "max_hr": 177,
-          "avg_cadence": 72.583984,
-          "zone": 2,
-          "training_load": 145.70898,
-          "decoupling": 9.964957
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 2,
-          "avg_hr": 109,
-          "max_hr": 110,
-          "zone": 1,
-          "decoupling": "NaN"
-        }
-      ]
-    },
-    {
-      "activity_id": "i193594920",
-      "date": "2026-10-04",
-      "type": "Ride",
-      "name": "Vicente L\u00f3pez Road Cycling",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 448,
-          "avg_power": 87,
-          "max_power": 400,
-          "avg_cadence": 38.289413,
-          "zone": 1,
-          "training_load": 1.6183308
-        }
-      ]
-    },
     {
       "activity_id": "i193899157",
       "date": "2026-10-05",
@@ -2170,6 +2072,126 @@
           "zone": 3,
           "training_load": 4.128166,
           "decoupling": 14.563963
+        }
+      ]
+    },
+    {
+      "activity_id": "i217950336",
+      "date": "2026-12-03",
+      "type": "Ride",
+      "name": "San Isidro Road Cycling",
+      "interval_summary": [
+        "2x 3m57s 238w",
+        "1x 11s 471w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1336,
+          "avg_power": 181,
+          "max_power": 430,
+          "avg_hr": 127,
+          "max_hr": 153,
+          "avg_cadence": 75.85492,
+          "zone": 2,
+          "training_load": 15.466882,
+          "decoupling": 8.717092
+        },
+        {
+          "type": "WORK",
+          "label": "237s@238w83rpm",
+          "duration_secs": 240,
+          "avg_power": 237,
+          "max_power": 470,
+          "avg_hr": 141,
+          "max_hr": 158,
+          "avg_cadence": 83.225945,
+          "zone": 3,
+          "training_load": 3.7985432,
+          "decoupling": -6.82888
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 106,
+          "avg_power": 229,
+          "max_power": 311,
+          "avg_hr": 146,
+          "max_hr": 158,
+          "avg_cadence": 88.28302,
+          "zone": 2,
+          "training_load": 1.8844445,
+          "decoupling": -7.592656
+        },
+        {
+          "type": "WORK",
+          "label": "237s@238w83rpm",
+          "duration_secs": 234,
+          "avg_power": 238,
+          "max_power": 346,
+          "avg_hr": 144,
+          "max_hr": 155,
+          "avg_cadence": 82.4188,
+          "zone": 3,
+          "training_load": 3.799152,
+          "decoupling": -2.787969
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1127,
+          "avg_power": 191,
+          "max_power": 356,
+          "avg_hr": 133,
+          "max_hr": 150,
+          "avg_cadence": 79.87134,
+          "zone": 2,
+          "training_load": 13.030408,
+          "decoupling": -2.8372877
+        },
+        {
+          "type": "WORK",
+          "label": "11s@471w68rpm",
+          "duration_secs": 11,
+          "avg_power": 471,
+          "max_power": 558,
+          "avg_hr": 146,
+          "max_hr": 149,
+          "avg_cadence": 68.09091,
+          "zone": 7,
+          "training_load": 0.2748283,
+          "decoupling": -5.0296316
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2205,
+          "avg_power": 184,
+          "max_power": 748,
+          "avg_hr": 132,
+          "max_hr": 160,
+          "avg_cadence": 71.23836,
+          "zone": 2,
+          "training_load": 29.561207,
+          "decoupling": -8.8743
+        }
+      ]
+    },
+    {
+      "activity_id": "i217949211",
+      "date": "2026-12-03",
+      "type": "Ride",
+      "name": "Road Cycling",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 68,
+          "avg_power": 119,
+          "max_power": 577,
+          "avg_hr": 108,
+          "max_hr": 116,
+          "avg_cadence": 61.816666,
+          "zone": 1,
+          "training_load": 0.27834085,
+          "decoupling": 41.224136
         }
       ]
     }
