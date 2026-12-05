@@ -1,58 +1,10 @@
 {
-  "generated_at": "2026-12-04T22:58:37.842896",
+  "generated_at": "2026-12-05T04:07:39.130472",
   "version": "3.112",
   "script_hash": "5b85d9c9b9b5",
   "scan_hours": 168,
   "retention_days": 60,
   "activities": [
-    {
-      "activity_id": "i193899157",
-      "date": "2026-10-05",
-      "type": "Run",
-      "name": "RUN Z2",
-      "interval_summary": [
-        "1x 2m59s 132bpm"
-      ],
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 114,
-          "avg_power": 404,
-          "max_power": 514,
-          "avg_hr": 115,
-          "max_hr": 131,
-          "avg_cadence": 76.570175,
-          "zone": 1,
-          "training_load": 2.6693022,
-          "decoupling": 24.715681
-        },
-        {
-          "type": "WORK",
-          "label": "179s@363w79rpm",
-          "duration_secs": 179,
-          "avg_power": 363,
-          "max_power": 384,
-          "avg_hr": 132,
-          "max_hr": 141,
-          "avg_cadence": 79.061455,
-          "zone": 2,
-          "training_load": 3.6847205,
-          "decoupling": 1.917479
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1348,
-          "avg_power": 349,
-          "max_power": 529,
-          "avg_hr": 139,
-          "max_hr": 147,
-          "avg_cadence": 78.39837,
-          "zone": 2,
-          "training_load": 26.545574,
-          "decoupling": 2.2088923
-        }
-      ]
-    },
     {
       "activity_id": "i194468424",
       "date": "2026-10-06",
