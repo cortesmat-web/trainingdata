@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:32:34.664511",
+  "generated_at": "2026-12-13T13:53:09.386420",
   "version": "3.112",
   "script_hash": "5b85d9c9b9b5",
   "scan_hours": 168,
@@ -1972,6 +1972,78 @@
           "zone": 2,
           "training_load": 11.269424,
           "decoupling": -4.4776864
+        }
+      ]
+    },
+    {
+      "activity_id": "i221938395",
+      "date": "2026-12-12",
+      "type": "Ride",
+      "name": "San Isidro Road Cycling",
+      "interval_summary": [
+        "1x 56m45s 134w",
+        "1x 22m47s 224w",
+        "1x 4m5s 242w",
+        "1x 1h42m 102w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "3405s@134w68rpm",
+          "duration_secs": 3405,
+          "avg_power": 134,
+          "max_power": 715,
+          "avg_hr": 121,
+          "max_hr": 156,
+          "avg_cadence": 67.9498,
+          "zone": 1,
+          "training_load": 31.193777,
+          "decoupling": 19.581501
+        },
+        {
+          "type": "WORK",
+          "label": "1367s@224w78rpm",
+          "duration_secs": 1367,
+          "avg_power": 224,
+          "max_power": 1004,
+          "avg_hr": 155,
+          "max_hr": 176,
+          "avg_cadence": 77.50915,
+          "zone": 2,
+          "training_load": 27.957987,
+          "decoupling": 2.5726247
+        },
+        {
+          "type": "WORK",
+          "label": "245s@242w71rpm",
+          "duration_secs": 245,
+          "avg_power": 242,
+          "max_power": 741,
+          "avg_hr": 163,
+          "max_hr": 176,
+          "avg_cadence": 71.20408,
+          "zone": 3,
+          "training_load": 6.2047405,
+          "decoupling": -20.576681
+        },
+        {
+          "type": "WORK",
+          "label": "6167s@102w59rpm",
+          "duration_secs": 6167,
+          "avg_power": 102,
+          "max_power": 431,
+          "avg_hr": 126,
+          "max_hr": 157,
+          "avg_cadence": 58.555046,
+          "zone": 1,
+          "training_load": 18.92584
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 118,
+          "max_hr": 118,
+          "zone": 1
         }
       ]
     }
