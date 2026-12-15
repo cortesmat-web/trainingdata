@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:54:03.268960",
+  "generated_at": "2026-12-15T15:53:10.149908",
   "version": "3.112",
   "script_hash": "5b85d9c9b9b5",
   "scan_hours": 168,
@@ -2044,6 +2044,54 @@
           "avg_hr": 118,
           "max_hr": 118,
           "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i223046293",
+      "date": "2026-12-15",
+      "type": "Ride",
+      "name": "San Isidro Road Cycling",
+      "interval_summary": [
+        "1x 74s 335w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3110,
+          "avg_power": 197,
+          "max_power": 527,
+          "avg_hr": 126,
+          "max_hr": 143,
+          "avg_cadence": 79.357605,
+          "zone": 2,
+          "training_load": 38.89208,
+          "decoupling": 4.3145876
+        },
+        {
+          "type": "WORK",
+          "label": "74s@335w87rpm",
+          "duration_secs": 74,
+          "avg_power": 335,
+          "max_power": 507,
+          "avg_hr": 148,
+          "max_hr": 158,
+          "avg_cadence": 87.13513,
+          "zone": 5,
+          "training_load": 2.1089444,
+          "decoupling": 14.863052
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 629,
+          "avg_power": 190,
+          "max_power": 538,
+          "avg_hr": 133,
+          "max_hr": 158,
+          "avg_cadence": 68.07743,
+          "zone": 2,
+          "training_load": 8.406951,
+          "decoupling": -9.62992
         }
       ]
     }
