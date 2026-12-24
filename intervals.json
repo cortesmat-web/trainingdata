@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:46:58.652066",
+  "generated_at": "2026-12-24T16:01:34.195953",
   "version": "3.112",
   "script_hash": "5b85d9c9b9b5",
   "scan_hours": 168,
@@ -2047,6 +2047,54 @@
           "zone": 4,
           "training_load": 3.2631433,
           "decoupling": -2.2414253
+        }
+      ]
+    },
+    {
+      "activity_id": "i227355374",
+      "date": "2026-12-24",
+      "type": "Run",
+      "name": "Vicente L\u00f3pez Running",
+      "interval_summary": [
+        "1x 3m44s 143bpm"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 937,
+          "avg_power": 317,
+          "max_power": 494,
+          "avg_hr": 130,
+          "max_hr": 146,
+          "avg_cadence": 75.62825,
+          "zone": 2,
+          "training_load": 13.891855,
+          "decoupling": 3.495849
+        },
+        {
+          "type": "WORK",
+          "label": "224s@337w77rpm",
+          "duration_secs": 224,
+          "avg_power": 337,
+          "max_power": 383,
+          "avg_hr": 143,
+          "max_hr": 146,
+          "avg_cadence": 76.54464,
+          "zone": 2,
+          "training_load": 3.9074404,
+          "decoupling": -4.0583572
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1898,
+          "avg_power": 337,
+          "max_power": 648,
+          "avg_hr": 150,
+          "max_hr": 170,
+          "avg_cadence": 76.15917,
+          "zone": 3,
+          "training_load": 32.631657,
+          "decoupling": 1.4005766
         }
       ]
     }
