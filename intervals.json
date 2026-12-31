@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:56:22.648599",
+  "generated_at": "2026-12-31T22:27:25.640876",
   "version": "3.112",
   "script_hash": "5b85d9c9b9b5",
   "scan_hours": 168,
@@ -2312,6 +2312,84 @@
           "avg_cadence": 77.0,
           "zone": 2,
           "training_load": 0.016421052
+        }
+      ]
+    },
+    {
+      "activity_id": "i230588190",
+      "date": "2026-12-31",
+      "type": "Ride",
+      "name": "San Isidro Road Cycling",
+      "interval_summary": [
+        "1x 29m54s 190w",
+        "1x 23m55s 230w",
+        "1x 92s 285w",
+        "1x 1h24m 196w",
+        "1x 1h10m 125w"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "1794s@190w74rpm",
+          "duration_secs": 1794,
+          "avg_power": 190,
+          "max_power": 1036,
+          "avg_hr": 123,
+          "max_hr": 158,
+          "avg_cadence": 74.46677,
+          "zone": 2,
+          "training_load": 24.124445,
+          "decoupling": -42.39446
+        },
+        {
+          "type": "WORK",
+          "label": "1435s@230w81rpm",
+          "duration_secs": 1435,
+          "avg_power": 230,
+          "max_power": 835,
+          "avg_hr": 143,
+          "max_hr": 165,
+          "avg_cadence": 80.50453,
+          "zone": 2,
+          "training_load": 28.69046,
+          "decoupling": 4.3079
+        },
+        {
+          "type": "WORK",
+          "label": "92s@285w77rpm",
+          "duration_secs": 92,
+          "avg_power": 285,
+          "max_power": 878,
+          "avg_hr": 160,
+          "max_hr": 167,
+          "avg_cadence": 76.847824,
+          "zone": 4,
+          "training_load": 2.4900312,
+          "decoupling": 17.989193
+        },
+        {
+          "type": "WORK",
+          "label": "5090s@196w78rpm",
+          "duration_secs": 5090,
+          "avg_power": 196,
+          "max_power": 1018,
+          "avg_hr": 138,
+          "max_hr": 171,
+          "avg_cadence": 78.235176,
+          "zone": 2,
+          "training_load": 60.555603
+        },
+        {
+          "type": "WORK",
+          "label": "4239s@125w55rpm",
+          "duration_secs": 4239,
+          "avg_power": 125,
+          "max_power": 700,
+          "avg_hr": 123,
+          "max_hr": 168,
+          "avg_cadence": 54.78235,
+          "zone": 1,
+          "training_load": 31.149223
         }
       ]
     }
